@@ -1,0 +1,21 @@
+{
+    "name": "birka/tenth",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Birka\\Tenth\\": "src/"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.0",
+        "phpstan/phpstan": "2.1",
+        "phpunit/phpunit": "10",
+        "phpstan/phpstan-phpunit": "2.0"
+    }
+}
